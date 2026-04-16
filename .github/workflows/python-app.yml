@@ -27,4 +27,4 @@ jobs:
         
     - name: Executar o pytest do projeto
       run: |
-        pytest tests/ -v --tb=short
+        PYTHONPATH=. pytest tests/ -v --tb=short
